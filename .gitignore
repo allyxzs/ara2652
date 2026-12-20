@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local map notes and exports
+*.local.md
+notes/
+exports/
+*.geojson.local
+
+# Build output
+_site/
+dist/
